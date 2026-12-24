@@ -13,18 +13,18 @@
 </head>
 <body>
 <h1>개인정보처리방침</h1>
-<p class="date">시행일: 2026년 12월 21일</p>
+<p class="date">시행일: 2026년 12월 21일 (2026년 12월 24일 개정: 재생목록 권한 추가)</p>
 
 <p>데일리 마켓 브리핑(이하 "서비스")은 YouTube API 서비스를 사용합니다. 서비스를 이용하면
 <a href="https://www.youtube.com/t/terms">YouTube 서비스 약관</a>에 동의하는 것으로 간주되며,
 <a href="https://policies.google.com/privacy">Google 개인정보처리방침</a>이 함께 적용됩니다.</p>
 
 <h2>1. 수집하는 정보</h2>
-<p>서비스는 운영자 본인의 유튜브 채널에 영상을 업로드하기 위해, 운영자가 직접 허용한 Google OAuth 인증 정보
-(업로드 권한 <code>youtube.upload</code>)만 사용합니다. 시청자나 다른 사용자의 개인정보는 수집하지 않습니다.</p>
+<p>서비스는 운영자 본인의 유튜브 채널에 영상을 업로드하고 재생목록에 담기 위해, 운영자가 직접 허용한 Google OAuth 인증 정보
+(업로드 권한 <code>youtube.upload</code>, 재생목록에 담기 위한 계정 관리 권한 <code>youtube</code>)만 사용합니다. 시청자나 다른 사용자의 개인정보는 수집하지 않습니다.</p>
 
 <h2>2. 정보의 이용 목적</h2>
-<p>인증 정보는 운영자 채널에 브리핑 영상을 업로드하는 용도로만 사용하며, 다른 목적으로 사용하지 않습니다.</p>
+<p>인증 정보는 운영자 채널에 영상을 업로드하고 해당 영상을 채널의 재생목록에 담는 용도로만 사용하며, 다른 목적으로 사용하지 않습니다.</p>
 
 <h2>3. 보관 및 보호</h2>
 <p>인증 정보는 운영자의 컴퓨터와 암호화된 저장소(GitHub Actions Secrets)에만 보관되며 외부에 공개하지 않습니다.</p>
@@ -49,7 +49,8 @@
 <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>, and the
 <a href="https://policies.google.com/privacy">Google Privacy Policy</a> applies.
 The service only uses the Google OAuth credentials that the operator granted for their own channel
-(<code>youtube.upload</code> scope) to upload briefing videos. It does not collect, store or share any
+(<code>youtube.upload</code> scope to upload videos, and <code>youtube</code> scope only to add those videos to the
+channel's playlists). It does not collect, store or share any
 personal data of viewers or other users. Credentials are stored only on the operator's computer and in encrypted
 GitHub Actions secrets, are never sold or shared, and access can be revoked at any time at
 <a href="https://myaccount.google.com/permissions">Google Account permissions</a>.
